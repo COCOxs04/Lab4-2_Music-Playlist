@@ -1,4 +1,4 @@
-%%writefile app.py
+
 import streamlit as st
 
 # --- 1. Song Class (ปรับให้เก็บข้อมูลไฟล์เสียง) ---
